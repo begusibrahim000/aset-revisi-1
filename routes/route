@@ -1,0 +1,31 @@
+route
+
+# master data
+http://localhost:8000/master/brand
+
+http://localhost:8000/master/supplier
+
+http://localhost:8000/master/kategori
+
+http://localhost:8000/master/lokasi
+
+http://localhost:8000/master/kondisi
+
+http://localhost:8000/master/tipe
+
+http://localhost:8000/master/departemen
+
+http://localhost:8000/master/pemilik-aset
+
+# kompleks
+
+http://localhost:8000/barang-tetap
+
+http://localhost:8000/barang-consumable
+
+http://localhost:8000/barang-masuk
+
+http://localhost:8000/barang-keluar
+
+http://localhost:8000/barang-keluar-aset
+
